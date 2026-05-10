@@ -1,0 +1,23 @@
+{
+  "name": "desafio-colmeia-cypress-bdd",
+  "version": "1.0.0",
+  "description": "Framework de automacao E2E com Cypress, TypeScript e BDD para o desafio tecnico QA da Colmeia.",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.4",
+    "cypress": "^14.5.4",
+    "typescript": "^5.9.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/support/step_definitions/**/*.ts"
+    ]
+  }
+}
+
